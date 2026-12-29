@@ -1,7 +1,7 @@
 {
-  "name": "Kálamos: estudo do Novo Testamento",
+  "name": "Kálamos: estudo da Bíblia nas línguas originais",
   "short_name": "Kálamos",
-  "description": "Novo Testamento em grego e português lado a lado, com léxico, análise de cada palavra, busca, variantes dos manuscritos e caderno de estudo.",
+  "description": "A Bíblia em hebraico, aramaico, grego e português, com léxico, análise de cada palavra, busca, variantes dos manuscritos e caderno de estudo.",
   "lang": "pt-BR",
   "id": "./",
   "start_url": "./inicio",

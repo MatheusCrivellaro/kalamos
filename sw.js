@@ -1,6 +1,6 @@
 // Kálamos — service worker: funciona offline depois que os dados foram abertos ou baixados.
 // Os caminhos são relativos ao escopo, então funciona na raiz ou numa subpasta (GitHub Pages).
-const VERSION = "kalamos-v4"; // v4: Tradução Pública e dados com versão no endereço
+const VERSION = "kalamos-v5"; // v5: interface nova
 const DATA = "kalamos-dados"; // arquivos data/…?v=<versão>; só a versão mais nova fica guardada
 const BASE = new URL(self.registration.scope).pathname; // ex.: "/" ou "/kalamos/"
 const SHELL = ["", "index.html", "manifest.webmanifest", "kalamos.svg", "icons/icon-192.png"].map((p) => BASE + p);

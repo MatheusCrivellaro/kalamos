@@ -1,4 +1,4 @@
-import{_ as e,g as t,h as n,p as r,y as i}from"./common-DdqzhvdB.js";import{t as a}from"./chunk-6KYCQHYJ-q-tAnLao.js";import{a as o}from"./refs-mfBoalR3.js";import{g as s}from"./index-B2EM1ta7.js";var c=i(e(),1),l=`/kalamos/assets/alfabeto-DsXeTEX8.webp`,u=`/kalamos/assets/escriba-CrBxeCqI.webp`,d=`#version 300 es
+import{_ as e,g as t,h as n,p as r,y as i}from"./common-DdqzhvdB.js";import{t as a}from"./chunk-6KYCQHYJ-q-tAnLao.js";import{a as o}from"./refs-mfBoalR3.js";import{g as s}from"./index-LPE72i7X.js";var c=i(e(),1),l=`/kalamos/assets/alfabeto-DsXeTEX8.webp`,u=`/kalamos/assets/escriba-CrBxeCqI.webp`,d=`#version 300 es
 in vec2 p; in float u; in vec4 c; in float s; out float vu; out vec4 vc; out float vs;
 void main(){ vu=u; vc=c; vs=s; gl_Position=vec4(p,0.,1.); }`,f=`#version 300 es
 precision highp float; in float vu; in vec4 vc; in float vs; layout(location=0) out vec4 cor; layout(location=1) out vec4 alto;

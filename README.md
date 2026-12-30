@@ -1,6 +1,6 @@
 # Kálamos
 
-Estudo da Bíblia em hebraico, aramaico, grego e português, palavra por palavra. Gratuito, sem cadastro.
+Bíblia interlinear em hebraico, aramaico, grego e português, com léxico e análise gramatical. Gratuito, sem cadastro.
 
 **Abrir: https://matheuscrivellaro.github.io/kalamos/**
 
